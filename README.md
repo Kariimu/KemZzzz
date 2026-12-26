@@ -12,7 +12,7 @@
 
 - 👯 I’m looking to collaborate on **Real-World Problems**
 
-- 👨‍💻 All of my projects are available at [https://github.com/Karim](https://github.com/KemZzzz)
+- 👨‍💻 All of my projects are available at [https://github.com/Karim](https://github.com/Kariimu)
 
 - 📫 How to reach me **karmezt123@gmail.com**
 
